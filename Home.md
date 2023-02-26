@@ -1,5 +1,50 @@
-Welcome to the NO ESCAPE PRD!
+Product Requirements Document (PRD) for NO ESCAPE platform:
 
-- We need to have a platform where people can attend online & offline technical competitions. Offline registration and activities should be handled & integrated with the platform. Technical Competitions Should comprise problem-solving-based approaches on the platform where people can learn to solve high-tech problems in a fully practical way. The platform should be people-friendly and have a simple interface & tutorial based so that people can easily relate to using it with ease. The main focus should be on the functionalities such as there should be a challenges library, a hacking platform for coders where hackers can attack each other or play attack games with robots & computers, and a unique terminal with a code editor. There should also be a feature where one can create & build these challenges, a hacking platform for coders, create competitions & customize challenge bots as per need. There should be continuous activity logging for each people participating in the competition, & fraud detection, and activity tracking, Character Building  After, the contest there should be an analysis report for each people to be shared with them, also this report can be shared with recruiters who are searching for the people with those particular skills.
+Overview:
 
-There are a large number of companies in the world that are searching for people with high skills in cyber security. Many times they organize hacking competitions to hunt for challenges, we as the platform have a particular scope of developing such a platform where hackers can learn in a practical way by challenges &, and get analysis of their work on a regular basis. Our goal is to produce highly technical systems, & hackers who can use their, analytical, humanistic, smart & well-ethical minds to solve real-world flaws by viewing problems with vast scopes & scenarios. In this era of AI, the world needs a man force that can ease solve & detect system & AI flaws In the technical world, & recommends best practices to approach to complex problems.
+NO ESCAPE is an online and offline platform for technical competitions designed to help people learn and solve high-tech problems in a practical way. It is people-friendly with a simple interface and tutorial-based design to facilitate ease of use. The platform includes a challenges library, a hacking platform for coders, a unique terminal with a code editor, and features to create, customize, and build challenges. It also includes activity logging, fraud detection, tracking, and character building to help users develop the necessary skills to succeed in the cybersecurity industry.
+
+Features:
+
+Online and Offline Technical Competitions:
+NO ESCAPE allows users to participate in both online and offline technical competitions. Offline registration and activities are fully integrated with the platform.
+
+Problem-solving-based Approaches:
+Technical competitions on the platform are designed to be problem-solving-based to help users learn to solve high-tech problems in a practical way.
+
+People-friendly Interface:
+The platform has a people-friendly interface and tutorial-based design to facilitate ease of use for all users.
+
+Challenges Library:
+NO ESCAPE includes a challenges library that users can access to find different challenges that they can solve to improve their skills.
+
+Hacking Platform for Coders:
+The platform includes a hacking platform for coders, where users can attack each other or play attack games with robots and computers.
+
+Unique Terminal with a Code Editor:
+NO ESCAPE has a unique terminal with a code editor that users can use to write and test code.
+
+Create and Build Challenges:
+Users can create and build their own challenges, hack platforms for coders, create competitions, and customize challenge bots as per need.
+
+Continuous Activity Logging:
+The platform includes continuous activity logging for each person participating in the competition. This allows users to track their progress and identify areas for improvement.
+
+Fraud Detection and Activity Tracking:
+NO ESCAPE includes fraud detection and activity tracking to ensure that all activities on the platform are legitimate and in compliance with the platform's rules and regulations.
+
+Character Building:
+The platform includes character building to help users develop the necessary skills and mindset to succeed in the cybersecurity industry.
+
+Analysis Report:
+After the competition, each user will receive an analysis report that will be shared with them. This report will also be shared with recruiters who are searching for people with those particular skills.
+
+Highly Technical Systems:
+NO ESCAPE is designed to produce highly technical systems and hackers who can use their analytical, humanistic, smart, and well-ethical minds to solve real-world flaws by viewing problems with vast scopes and scenarios.
+
+Best Practices:
+In this era of AI, the platform will recommend best practices to approach complex problems and detect system and AI flaws in the technical world.
+
+Conclusion:
+
+NO ESCAPE is a platform designed to help users learn and solve high-tech problems in a practical way. It includes a challenges library, a hacking platform for coders, a unique terminal with a code editor, and features to create, customize, and build challenges. The platform also includes continuous activity logging, fraud detection, tracking, and character building to help users develop the necessary skills to succeed in the cybersecurity industry. After the competition, each user will receive an analysis report that will also be shared with recruiters. NO ESCAPE is designed to produce highly technical systems and hackers who can use their analytical, humanistic, smart, and well-ethical minds to solve real-world flaws.
