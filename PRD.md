@@ -93,6 +93,6 @@ Additional features for users to improve their skills in cybersecurity and ethic
 
 Providing training or education in cybersecurity and ethical hacking outside of the context of technical competitions.
 
-## Conclusion:
+# Conclusion:
 
 NO ESCAPE is a platform designed to help users learn and solve high-tech problems in a practical way. It includes a challenges library, a hacking platform for coders, a unique terminal with a code editor, and features to create, customize, and build challenges. The platform also includes continuous activity logging, fraud detection, tracking, and character building to help users develop the necessary skills to succeed in the cybersecurity industry. After the competition, each user will receive an analysis report that will also be shared with recruiters. NO ESCAPE is designed to produce highly technical systems and hackers who can use their analytical, humanistic, smart, and well-ethical minds to solve real-world flaws.
