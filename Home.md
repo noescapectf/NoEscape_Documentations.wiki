@@ -36,4 +36,6 @@ A roadmap for the platform is provided that outlines future enhancements, new fe
 ## Contributing
 Guidelines on how to contribute to the platform are provided, including code contributions, bug reports, and feature requests. The wiki explains how contributors can get involved with the platform and provides information about the contribution process.
 
+
+
 Overall, this GitHub wiki serves as a one-stop-shop for all information related to the NO ESCAPE platform, providing detailed and comprehensive documentation to ensure that users have all the information they need to use and maintain the platform effectively.
